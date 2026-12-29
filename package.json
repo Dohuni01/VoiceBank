@@ -1,0 +1,18 @@
+{
+  "name": "voicebank",
+  "version": "1.0.0",
+  "private": true,
+  "description": "말로 화면을 옮기고 잔액을 묻는 뱅킹 데모",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "openai": "^4.104.0"
+  }
+}
